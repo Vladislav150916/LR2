@@ -15,5 +15,4 @@ Scanner in = new Scanner(System.in);
 		}
 		in.close();
 	}
-
 }

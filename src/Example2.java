@@ -15,5 +15,4 @@ public class Example2 {
 		}
 		in.close();
 	}
-
 }
